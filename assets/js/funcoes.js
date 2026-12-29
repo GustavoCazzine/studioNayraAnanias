@@ -91,7 +91,74 @@ const servicosCilios = [
 /* ========================== DADOS: FEEDBACKS ========================== */
 /* ========================================================================== */
 
+// Avaliações do Google não trazem foto aqui: usa um avatar neutro.
+const AVATAR_PADRAO = "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 60 60%22%3E%3Ccircle cx=%2230%22 cy=%2230%22 r=%2230%22 fill=%22%23f0e8e0%22/%3E%3Ccircle cx=%2230%22 cy=%2224%22 r=%2210%22 fill=%22%23c4a882%22/%3E%3Cellipse cx=%2230%22 cy=%2250%22 rx=%2216%22 ry=%2210%22 fill=%22%23c4a882%22/%3E%3C/svg%3E";
+
 const slidesFeedbacks = [
+    {
+        nome: "Maria Eduarda Araujo",
+        texto: "O curso da Nayra é incrível, para quem está em busca de uma profissional ela é a pessoa certa!❤️",
+        imagem: AVATAR_PADRAO,
+        rating: 5,
+        source: "google",
+        destaque: "O curso da Nayra é incrível."
+    },
+    {
+        nome: "Raphaela Spolidoro",
+        texto: "Experiência ótima! A maca tem colchão de massagem, que permite relaxamento durante o procedimento. A Nayra é uma querida e excelente profissional e me ofereceu um cappuccino delicioso ao final do atendimento.",
+        imagem: AVATAR_PADRAO,
+        rating: 5,
+        source: "google",
+        destaque: "Experiência ótima!"
+    },
+    {
+        nome: "Milena Tatiane",
+        texto: "Ótimo atendimento! Experiência incrível, Nayra um amor de pessoa, super atenciosa, extrovertida e caprichosa ☺️❤️ A melhor da cidade sem dúvidas!!",
+        imagem: AVATAR_PADRAO,
+        rating: 5,
+        source: "google",
+        destaque: "A melhor da cidade sem dúvidas!"
+    },
+    {
+        nome: "Gabriela Tofanin",
+        texto: "Excelente profissional, indico de olhos fechados, ambiente confortável e acolhedor! 💖",
+        imagem: AVATAR_PADRAO,
+        rating: 5,
+        source: "google",
+        destaque: "Indico de olhos fechados."
+    },
+    {
+        nome: "Iasmim Nogueira",
+        texto: "Super profissional e com muita educação, sempre entende as necessidades do cliente e é bem carinhosa, adoro ela❤️❤️",
+        imagem: AVATAR_PADRAO,
+        rating: 5,
+        source: "google",
+        destaque: "Sempre entende as necessidades do cliente."
+    },
+    {
+        nome: "Vyvian Martins",
+        texto: "Atendimento incrível , procedimentos impecáveis que elevam a autoestima de qualquer mulher! Não vivo sem.",
+        imagem: AVATAR_PADRAO,
+        rating: 5,
+        source: "google",
+        destaque: "Procedimentos impecáveis."
+    },
+    {
+        nome: "Jucilene Queiroz",
+        texto: "Adorei o atendimento, cílios perfeito! Eu amei demais, voltarei sempre. Nayra é um amor.",
+        imagem: AVATAR_PADRAO,
+        rating: 5,
+        source: "google",
+        destaque: "Voltarei sempre."
+    },
+    {
+        nome: "Thainá Bastos",
+        texto: "Atendimento maravilhoso e trabalho impecável! Amei o resultado, ficou perfeito. Super recomendo! 💖✨",
+        imagem: AVATAR_PADRAO,
+        rating: 5,
+        source: "google",
+        destaque: "Super recomendo!"
+    },
     { 
         nome: "@brubsg2",
         texto: "Nunca fui ao studio, mas acompanhando aqui vejo seu empenho ❤️ continue!",

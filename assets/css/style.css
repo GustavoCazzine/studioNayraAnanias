@@ -1766,7 +1766,7 @@ section {
     gap: 2rem;
     width: max-content;
     flex-wrap: nowrap;
-    animation: scroll 80s linear infinite;
+    animation: scroll 144s linear infinite;
 }
 
 .scroller:hover .scroller__inner {
